@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold geometric M emblem -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M28,74V34H37L54,56L71,34H80V74H71V48L54,69L37,48V74H28Z" />
+    <!-- Accent bar underneath -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M34,79H74V84H34Z" />
+</vector>
